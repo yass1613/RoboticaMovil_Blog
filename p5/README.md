@@ -18,10 +18,14 @@ Para colocar cada lectura en el mapa utilizo la posición y la orientación que 
 En esta prueba el robot tardó **unos 4 minutos y medio** en recorrer el almacén y reconstruir el mapa. Se distinguen las dos salas, el paso entre ellas y las seis estanterías. Cuando hice la captura, la consola marcaba **110 zonas distintas visitadas**.
 
 **Foto del mapa con poco ruido**
+<img width="688" height="892" alt="Screenshot From 2026-12-03 13-16-01" src="https://github.com/user-attachments/assets/432c2aee-d739-42fa-aec4-d6ccb64a9e03" />
+
 
 <!-- Añadir aquí la foto del mapa con poco ruido. -->
 
 **Vídeo con poco ruido**
+
+
 
 <!-- Pegar aquí, en una línea aparte, la URL del vídeo con poco ruido. -->
 
@@ -32,6 +36,7 @@ Con ruido medio también pude distinguir las dos salas y las seis estanterías. 
 En esta captura algunas paredes aparecen ligeramente inclinadas y se ven bordes dobles. El robot seguía explorando después de haber dibujado las dos salas, así que el contador siguió aumentando.
 
 **Foto del mapa con ruido medio**
+<img width="686" height="932" alt="Screenshot From 2026-12-03 13-54-29" src="https://github.com/user-attachments/assets/beff38eb-8199-4fdf-ac68-ba3aee0d4f94" />
 
 <!-- Añadir aquí la foto del mapa con ruido medio. -->
 
