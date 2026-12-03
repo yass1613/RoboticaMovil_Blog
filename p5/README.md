@@ -24,7 +24,7 @@ En esta prueba el robot tardó **unos 4 minutos y medio** en recorrer el almacé
 <!-- Añadir aquí la foto del mapa con poco ruido. -->
 
 **Vídeo con poco ruido**
-
+https://youtu.be/axWmwcvvvrc
 
 
 <!-- Pegar aquí, en una línea aparte, la URL del vídeo con poco ruido. -->
@@ -41,6 +41,7 @@ En esta captura algunas paredes aparecen ligeramente inclinadas y se ven bordes 
 <!-- Añadir aquí la foto del mapa con ruido medio. -->
 
 **Vídeo con ruido medio**
+https://youtu.be/e_zIC9n7g9E
 
 <!-- Pegar aquí, en una línea aparte, la URL del vídeo con ruido medio. -->
 
@@ -49,7 +50,7 @@ En esta captura algunas paredes aparecen ligeramente inclinadas y se ven bordes 
 En el mundo con más ruido, el mapa me salió bastante peor. Al colocar cada escaneo con una posición y una orientación estimadas, los errores de odometría hacen que las lecturas de una misma pared puedan acabar en sitios diferentes. En el vídeo se aprecia cómo afecta esto al mapa mientras el robot sigue moviéndose.
 
 **Vídeo con mucho ruido**
-
+https://youtu.be/z0Hsiu-8ZEQ
 <!-- Pegar aquí, en una línea aparte, la URL del vídeo con mucho ruido. -->
 
 ## Detalles
